@@ -1,0 +1,44 @@
+name: Sync Amazon & 1688 Selection Data
+
+on:
+  schedule:
+    # 每天 UTC 03:00（北京时间 11:00）自动执行一次
+    - cron: '0 3 * * *'
+  workflow_dispatch: # 允许在 GitHub Actions 页面手动触发测试
+
+permissions:
+  contents: write # 允许 Action 提交更新后的 data.json
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: |
+          pip install requests beautifulsoup4
+
+      - name: Run sync script
+        run: |
+          python sync.py
+
+      - name: Commit and push updated data.json
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add data.json
+          # 仅在 data.json 有实际变化时才提交，避免空提交
+          if git diff --staged --quiet; then
+            echo "No changes in data.json, skipping commit."
+          else
+            git commit -m "chore: auto-sync product data ($(date +'%Y-%m-%d %H:%M UTC'))"
+            git push
+          fi
