@@ -1,0 +1,91 @@
+{
+  "sync_time": "2026-12-29 10:42",
+  "updated_at_utc": "2026-12-29 04:56:33 UTC",
+  "total_asins": 198323,
+  "marketplace_count": 9,
+  "board_count": 1,
+  "marketplaces": [
+    {
+      "code": "US",
+      "flag": "🇺🇸",
+      "name": "美国站 (US)",
+      "total": 30617,
+      "boards": []
+    },
+    {
+      "code": "UK",
+      "flag": "🇬🇧",
+      "name": "英国站 (UK)",
+      "total": 26241,
+      "boards": []
+    },
+    {
+      "code": "DE",
+      "flag": "🇩🇪",
+      "name": "德国站 (DE)",
+      "total": 25535,
+      "boards": []
+    },
+    {
+      "code": "FR",
+      "flag": "🇫🇷",
+      "name": "法国站 (FR)",
+      "total": 21597,
+      "boards": []
+    },
+    {
+      "code": "JP",
+      "flag": "🇯🇵",
+      "name": "日本站 (JP)",
+      "total": 21685,
+      "boards": []
+    },
+    {
+      "code": "CA",
+      "flag": "🇨🇦",
+      "name": "加拿大站 (CA)",
+      "total": 17605,
+      "boards": []
+    },
+    {
+      "code": "IT",
+      "flag": "🇮🇹",
+      "name": "意大利站 (IT)",
+      "total": 21608,
+      "boards": []
+    },
+    {
+      "code": "ES",
+      "flag": "🇪🇸",
+      "name": "西班牙站 (ES)",
+      "total": 17595,
+      "boards": []
+    },
+    {
+      "code": "1688",
+      "flag": "🇨🇳",
+      "name": "1688 货源中心 (1688)",
+      "total": 15840,
+      "boards": [
+        {
+          "type": "1688",
+          "name": "1688 最新上架榜",
+          "desc": "1688 源头工厂 · 爆款榜单按最新上架",
+          "count": 9812,
+          "latest_date": "12-28",
+          "daily_new": 3338
+        }
+      ]
+    }
+  ],
+  "csv_links": [
+    {
+      "title": "📄1688跨境销量榜单30天上架销量排序.csv点击下载原始 CSV",
+      "url": "https://d.myyxhy.top/下载/1688%E8%B7%A8%E5%A2%83%E9%94%80%E9%87%8F%E6%A6%9C%E5%8D%9530%E5%A4%A9%E4%B8%8A%E6%9E%B6%E9%94%80%E9%87%8F%E6%8E%92%E5%BA%8F.csv"
+    },
+    {
+      "title": "📄1688销量榜单上架时间排序.csv点击下载原始 CSV",
+      "url": "https://d.myyxhy.top/下载/1688%E9%94%80%E9%87%8F%E6%A6%9C%E5%8D%95%E4%B8%8A%E6%9E%B6%E6%97%B6%E9%97%B4%E6%8E%92%E5%BA%8F.csv"
+    }
+  ]
+}
