@@ -1,7 +1,7 @@
 {
-  "sync_time": "2026-12-29 10:42",
-  "updated_at_utc": "2026-12-29 04:56:33 UTC",
-  "total_asins": 198323,
+  "sync_time": "2026-12-30 17:05",
+  "updated_at_utc": "2026-12-30 10:18:31 UTC",
+  "total_asins": 210715,
   "marketplace_count": 9,
   "board_count": 1,
   "marketplaces": [
@@ -9,71 +9,71 @@
       "code": "US",
       "flag": "🇺🇸",
       "name": "美国站 (US)",
-      "total": 30617,
+      "total": 30676,
       "boards": []
     },
     {
       "code": "UK",
       "flag": "🇬🇧",
       "name": "英国站 (UK)",
-      "total": 26241,
+      "total": 26577,
       "boards": []
     },
     {
       "code": "DE",
       "flag": "🇩🇪",
       "name": "德国站 (DE)",
-      "total": 25535,
+      "total": 25443,
       "boards": []
     },
     {
       "code": "FR",
       "flag": "🇫🇷",
       "name": "法国站 (FR)",
-      "total": 21597,
+      "total": 21525,
       "boards": []
     },
     {
       "code": "JP",
       "flag": "🇯🇵",
       "name": "日本站 (JP)",
-      "total": 21685,
+      "total": 22197,
       "boards": []
     },
     {
       "code": "CA",
       "flag": "🇨🇦",
       "name": "加拿大站 (CA)",
-      "total": 17605,
+      "total": 18814,
       "boards": []
     },
     {
       "code": "IT",
       "flag": "🇮🇹",
       "name": "意大利站 (IT)",
-      "total": 21608,
+      "total": 22720,
       "boards": []
     },
     {
       "code": "ES",
       "flag": "🇪🇸",
       "name": "西班牙站 (ES)",
-      "total": 17595,
+      "total": 18872,
       "boards": []
     },
     {
       "code": "1688",
       "flag": "🇨🇳",
       "name": "1688 货源中心 (1688)",
-      "total": 15840,
+      "total": 23891,
       "boards": [
         {
           "type": "1688",
           "name": "1688 最新上架榜",
           "desc": "1688 源头工厂 · 爆款榜单按最新上架",
-          "count": 9812,
-          "latest_date": "12-28",
-          "daily_new": 3338
+          "count": 15738,
+          "latest_date": "12-29",
+          "daily_new": 7478
         }
       ]
     }
