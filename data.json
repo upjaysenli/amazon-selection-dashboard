@@ -1,7 +1,7 @@
 {
-  "sync_time": "2026-12-31 16:00",
-  "updated_at_utc": "2026-12-31 10:11:22 UTC",
-  "total_asins": 211511,
+  "sync_time": "2027-01-01 18:28",
+  "updated_at_utc": "2027-01-01 10:41:40 UTC",
+  "total_asins": 218274,
   "marketplace_count": 9,
   "board_count": 1,
   "marketplaces": [
@@ -9,56 +9,56 @@
       "code": "US",
       "flag": "🇺🇸",
       "name": "美国站 (US)",
-      "total": 34045,
+      "total": 35914,
       "boards": []
     },
     {
       "code": "UK",
       "flag": "🇬🇧",
       "name": "英国站 (UK)",
-      "total": 28001,
+      "total": 28926,
       "boards": []
     },
     {
       "code": "DE",
       "flag": "🇩🇪",
       "name": "德国站 (DE)",
-      "total": 26977,
+      "total": 28156,
       "boards": []
     },
     {
       "code": "FR",
       "flag": "🇫🇷",
       "name": "法国站 (FR)",
-      "total": 23353,
+      "total": 23742,
       "boards": []
     },
     {
       "code": "JP",
       "flag": "🇯🇵",
       "name": "日本站 (JP)",
-      "total": 24528,
+      "total": 25047,
       "boards": []
     },
     {
       "code": "CA",
       "flag": "🇨🇦",
       "name": "加拿大站 (CA)",
-      "total": 21383,
+      "total": 21942,
       "boards": []
     },
     {
       "code": "IT",
       "flag": "🇮🇹",
       "name": "意大利站 (IT)",
-      "total": 24563,
+      "total": 25525,
       "boards": []
     },
     {
       "code": "ES",
       "flag": "🇪🇸",
       "name": "西班牙站 (ES)",
-      "total": 22587,
+      "total": 22948,
       "boards": []
     },
     {
